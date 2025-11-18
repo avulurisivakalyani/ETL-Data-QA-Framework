@@ -1,0 +1,1 @@
+Loads CURATED into Cosmos DB
